@@ -1,0 +1,23 @@
+.env
+.venv/
+__pycache__/
+*.db*
+.ruff_cache/
+agent/nightwatch
+dist/
+
+.env.*
+!.env.example
+*.sqlite*
+node_modules/
+
+# Local secrets and private key stores
+.envrc
+*.env
+*.env.*
+*.p12
+*.pfx
+*.key
+id_rsa
+id_ed25519
+*.pem
